@@ -9,10 +9,26 @@ build/
 dist/
 *.zip
 
-.terraform/
+# Terraform working directories
+**/.terraform/*
+
+# Terraform state files
 *.tfstate
 *.tfstate.*
-*.tfplan
+
+# Crash logs
 crash.log
+crash.*.log
+
+# Terraform plans
+*.tfplan
+tfplan
+
+# Sensitive variables
+*.secret.tfvars
+*.secret.tfvars.json
+
+# Keep provider dependency lock files
+!.terraform.lock.hcl
 
 .env
